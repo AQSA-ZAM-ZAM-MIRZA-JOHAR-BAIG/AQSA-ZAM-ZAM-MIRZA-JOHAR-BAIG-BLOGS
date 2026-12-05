@@ -313,7 +313,7 @@ export default async function BlogPostPage({
   };
 
   return (
-    <article className="max-w-4xl mx-auto flex flex-col gap-8 pb-16" itemScope itemType="https://schema.org/BlogPosting">
+    <article className="mx-auto flex w-full min-w-0 max-w-4xl flex-col gap-8 pb-16" itemScope itemType="https://schema.org/BlogPosting">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
@@ -321,7 +321,7 @@ export default async function BlogPostPage({
 
       {/* Breadcrumb nav */}
       <nav aria-label="Breadcrumb">
-        <ol className="flex items-center gap-2 text-sm text-muted-foreground" itemScope itemType="https://schema.org/BreadcrumbList">
+        <ol className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted-foreground" itemScope itemType="https://schema.org/BreadcrumbList">
           <li itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem">
             <Link href="/" className="hover:text-primary transition-colors" itemProp="item">
               <span itemProp="name">Home</span>
@@ -353,7 +353,7 @@ export default async function BlogPostPage({
         </div>
 
         <h1
-          className="text-4xl md:text-6xl font-extrabold font-outfit tracking-tight leading-tight"
+          className="font-outfit text-3xl leading-tight font-extrabold text-balance tracking-tight sm:text-4xl md:text-6xl"
           itemProp="headline"
         >
           {post.title}
@@ -409,7 +409,7 @@ export default async function BlogPostPage({
 
         {/* Article Body */}
         <div
-          className="prose prose-invert prose-lg max-w-none flex-1 font-inter
+          className="prose prose-invert min-w-0 max-w-none flex-1 font-inter [overflow-wrap:anywhere] sm:prose-lg
             prose-headings:font-outfit prose-headings:font-bold prose-headings:text-foreground
             prose-h2:text-2xl prose-h2:mt-10 prose-h2:mb-4
             prose-a:text-primary hover:prose-a:text-primary/80
@@ -417,7 +417,7 @@ export default async function BlogPostPage({
             prose-li:text-muted-foreground
             prose-strong:text-foreground
             prose-blockquote:border-primary prose-blockquote:bg-white/5 prose-blockquote:px-6 prose-blockquote:py-4 prose-blockquote:rounded-r-lg prose-blockquote:font-medium prose-blockquote:not-italic
-            prose-pre:bg-black/50 prose-pre:border prose-pre:border-white/10 prose-pre:backdrop-blur-md prose-pre:text-sm"
+            prose-pre:overflow-x-auto prose-pre:bg-black/50 prose-pre:border prose-pre:border-white/10 prose-pre:backdrop-blur-md prose-pre:text-sm"
           dangerouslySetInnerHTML={{ __html: post.content }}
           itemProp="articleBody"
         />

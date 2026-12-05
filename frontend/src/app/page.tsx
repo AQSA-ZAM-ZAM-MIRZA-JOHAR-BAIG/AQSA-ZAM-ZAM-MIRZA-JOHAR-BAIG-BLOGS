@@ -104,13 +104,12 @@ export default function Home() {
         {/* Hero Section */}
         <section
           aria-label="AQSA ZAM ZAM MIRZA JOHAR BAIG hero introduction"
-          className="relative pt-12 pb-8 md:pt-24 md:pb-16 flex flex-col md:flex-row gap-12 text-center md:text-left items-center"
+          className="relative flex flex-col items-center gap-10 pt-10 pb-8 text-center lg:flex-row lg:gap-12 lg:pt-24 lg:pb-16 lg:text-left"
         >
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/20 blur-[120px] rounded-full -z-10 pointer-events-none" />
+          <div aria-hidden="true" className="pointer-events-none absolute top-0 bottom-0 left-1/2 -z-10 w-full max-w-[600px] -translate-x-1/2 rounded-full bg-primary/20 blur-[120px]" />
 
-          <div className="flex-1 flex flex-col items-center md:items-start">
-
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold font-outfit tracking-tight mb-6">
+          <div className="flex min-w-0 flex-1 flex-col items-center lg:items-start">
+            <h1 className="mb-6 font-outfit text-4xl font-extrabold text-balance tracking-tight md:text-6xl xl:text-7xl">
               Software Engineering Blog
               <span className="text-gradient block mt-2 text-2xl md:text-4xl font-semibold">
                 by Aqsa Zam Zam Mirza Johar Baig
@@ -137,14 +136,14 @@ export default function Home() {
             </div>
 
             {/* Trust signals */}
-            <div className="flex flex-wrap gap-6 mt-8 text-sm text-muted-foreground">
+            <div className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-muted-foreground lg:justify-start">
               <span className="flex items-center gap-1"><Cloud className="w-4 h-4 text-primary" /> AWS Certified</span>
               <span className="flex items-center gap-1"><Cpu className="w-4 h-4 text-primary" /> Grade O (Outstanding) @ Y.C. College</span>
               <span className="flex items-center gap-1"><Code className="w-4 h-4 text-primary" /> 3 Production Projects</span>
             </div>
           </div>
 
-          <div className="w-64 h-64 md:w-96 md:h-96 rounded-full overflow-hidden border-4 border-primary/20 shadow-2xl relative shrink-0 bg-secondary/50">
+          <div className="relative aspect-square w-56 max-w-full shrink-0 overflow-hidden rounded-full border-4 border-primary/20 bg-secondary/50 shadow-2xl sm:w-64 lg:w-80 xl:w-96">
             <Image
               src="/profile.png"
               alt="AQSA ZAM ZAM MIRZA JOHAR BAIG — AI/ML Engineer and Full-Stack Developer from Y.C. College"
@@ -153,7 +152,7 @@ export default function Home() {
               priority
               unoptimized
               fetchPriority="high"
-              sizes="(max-width: 768px) 256px, 384px"
+              sizes="(max-width: 639px) 224px, (max-width: 1023px) 256px, (max-width: 1279px) 320px, 384px"
             />
           </div>
         </section>

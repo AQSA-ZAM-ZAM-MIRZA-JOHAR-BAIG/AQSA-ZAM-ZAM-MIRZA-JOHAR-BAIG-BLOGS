@@ -255,10 +255,10 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${inter.variable} ${outfit.variable} font-sans antialiased min-h-screen flex flex-col bg-background text-foreground`}
+        className={`${inter.variable} ${outfit.variable} antialiased min-h-screen flex flex-col bg-background text-foreground`}
       >
         <header className="sticky top-0 left-0 right-0 z-50 glass border-b border-white/10">
-          <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+          <div className="mx-auto flex min-h-16 max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-3">
             <Link
               href="/"
               className="text-xl md:text-2xl font-bold font-outfit text-gradient tracking-tight"
@@ -266,7 +266,7 @@ export default function RootLayout({
             >
               AqsA Baig
             </Link>
-            <nav aria-label="Main navigation" className="hidden md:flex gap-6">
+            <nav aria-label="Main navigation" className="flex w-full flex-wrap gap-x-4 gap-y-2 md:w-auto md:gap-x-6">
               <Link href="/" className="text-sm font-medium hover:text-primary transition-colors">Home</Link>
               <Link href="/about" className="text-sm font-medium hover:text-primary transition-colors">About</Link>
               <Link href="/portfolio" className="text-sm font-medium hover:text-primary transition-colors">Portfolio</Link>

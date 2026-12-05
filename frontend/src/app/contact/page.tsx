@@ -27,8 +27,8 @@ export default function ContactPage() {
         </p>
       </div>
 
-      <div className="grid md:grid-cols-2 gap-12">
-        <div className="space-y-8 glass-panel p-8 rounded-2xl border border-white/5">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-2 lg:gap-12">
+        <div className="glass-panel min-w-0 space-y-8 rounded-2xl border border-white/5 p-5 sm:p-8 [overflow-wrap:anywhere]">
           <h2 className="text-2xl font-bold font-outfit">Contact Information</h2>
           <p className="text-muted-foreground">
             Feel free to reach out directly through any of these platforms. I typically respond within 24-48 hours.
@@ -119,7 +119,7 @@ export default function ContactPage() {
           </div>
         </div>
 
-        <div className="glass-panel p-8 rounded-2xl border border-white/5">
+        <div className="glass-panel min-w-0 rounded-2xl border border-white/5 p-5 sm:p-8">
           <h2 className="text-2xl font-bold font-outfit mb-6">Send a Message</h2>
 
           {submitted ? (
