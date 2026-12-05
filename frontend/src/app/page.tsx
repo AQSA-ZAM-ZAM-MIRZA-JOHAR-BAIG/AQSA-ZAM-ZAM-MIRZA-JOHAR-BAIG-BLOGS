@@ -4,16 +4,20 @@ import { ArrowRight, Code, BookOpen, MessageSquare, Cpu, Cloud, PenTool } from "
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI/ML Engineer | AQSA M. J. BAIG",
-  description:
-    "Portfolio of AQSA ZAM ZAM MIRZA JOHAR BAIG. AI/ML Engineer, Full-Stack Developer & AWS Certified Cloud Practitioner from Y.C. College (Yashwantrao Chavan College, Grade O Outstanding, Open Category).",
+  title: { absolute: "Software Engineering Blog | Aqsa Zam Zam Mirza Johar Baig" },
+  description: "Read Aqsa Mirza’s technical articles on full-stack development, machine learning deployments, AWS and software engineering interviews.",
   alternates: { canonical: "https://aqsa-zam-zam-mirza-johar-baig-blogs.vercel.app/" },
   openGraph: {
-    title: "AI/ML Engineer | AQSA M. J. BAIG",
-    description: "Portfolio of AQSA ZAM ZAM MIRZA JOHAR BAIG. AI/ML Engineer, Full-Stack Developer & AWS Certified.",
-    type: "website",
+    title: "Software Engineering Blog | Aqsa Zam Zam Mirza Johar Baig",
+    description: "Read Aqsa Mirza’s technical articles on full-stack development, machine learning deployments, AWS and software engineering interviews.",
     url: "https://aqsa-zam-zam-mirza-johar-baig-blogs.vercel.app/",
-    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "AQSA M. J. BAIG Portfolio" }],
+    images: ["/og-image.jpg"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Software Engineering Blog | Aqsa Zam Zam Mirza Johar Baig",
+    description: "Read Aqsa Mirza’s technical articles on full-stack development, machine learning deployments, AWS and software engineering interviews.",
+    images: ["/og-image.jpg"],
   },
 };
 
@@ -105,29 +109,24 @@ export default function Home() {
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/20 blur-[120px] rounded-full -z-10 pointer-events-none" />
 
           <div className="flex-1 flex flex-col items-center md:items-start">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full glass border-primary/30 text-primary text-sm font-medium mb-6 animate-pulse">
-              <span>CS Achiever @ Y.C. College (Grade O, Open) · AWS Certified · AI/ML Specialist</span>
-            </div>
 
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold font-outfit tracking-tight mb-6">
-              AQSA ZAM ZAM<br />MIRZA JOHAR BAIG
+              Software Engineering Blog
               <span className="text-gradient block mt-2 text-2xl md:text-4xl font-semibold">
-                AI/ML Engineer & Full-Stack Developer
+                by Aqsa Zam Zam Mirza Johar Baig
               </span>
             </h1>
 
             <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl">
-              Computer Science student at <strong>Y.C. College (Yashwantrao Chavan College)</strong> (Grade O Outstanding, Open Category),
-              specializing in AI & Machine Learning. I build production-grade full-stack applications,
-              deploy cloud architectures on <strong>AWS</strong>, and write original Urdu Shayari.
+              Read how I built full-stack applications, deployed machine learning models on AWS and prepared for software engineering interviews. The articles include project decisions and implementation details you can apply to your own work.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
               <Link
-                href="/portfolio"
+                href="/blog"
                 className="bg-primary hover:bg-primary/90 text-white font-semibold py-3 px-8 rounded-lg transition-colors text-center shadow-lg shadow-primary/25 flex items-center justify-center gap-2"
               >
-                <Code className="w-5 h-5" /> View Projects
+                <BookOpen className="w-5 h-5" /> Read the Blog
               </Link>
               <Link
                 href="/about"
